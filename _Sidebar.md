@@ -1,4 +1,10 @@
-# [Math](https://github.com/zakarialaoui10/ziko.js/wiki/Math)
+# Math
+ - ## [Functions](https://github.com/zakarialaoui10/ziko.js/wiki/Math-Functions)
+ - ## [Utils](https://github.com/zakarialaoui10/ziko.js/wiki/Math-Utils)
+ - ## [Random](https://github.com/zakarialaoui10/ziko.js/wiki/Math-Random)
+ - ## [Complex](https://github.com/zakarialaoui10/ziko.js/wiki/Math-Complex)
+ - ## [Matrix](https://github.com/zakarialaoui10/ziko.js/wiki/Math-Matrix)
+ - ## [Signal](https://github.com/zakarialaoui10/ziko.js/wiki/Math-Signal)
 # [UI](https://github.com/zakarialaoui10/ziko.js/wiki/UI)
 # [Time](https://github.com/zakarialaoui10/ziko.js/wiki/Time)
 # [Data](https://github.com/zakarialaoui10/ziko.js/wiki/Data)
