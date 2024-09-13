@@ -1,8 +1,8 @@
 # Core
 ## Math
- - ### [Overview](https://github.com/zakarialaoui10/ziko.js/wiki/1-0-Overview)
- - ### [Functions](https://github.com/zakarialaoui10/ziko.js/wiki/Math-Functions)
- - ### [Utils](https://github.com/zakarialaoui10/ziko.js/blob/main/docs/api/en/Math/Functions.md)
+ - **[Overview](https://github.com/zakarialaoui10/ziko.js/wiki/1-0-Overview)**
+ - **[Functions](https://github.com/zakarialaoui10/ziko.js/wiki/Math-Functions)**
+ - **[Utils](https://github.com/zakarialaoui10/ziko.js/blob/main/docs/api/en/Math/Functions.md)**
  - ### [Random](https://github.com/zakarialaoui10/ziko.js/wiki/Math-Random)
  - ### [Complex](https://github.com/zakarialaoui10/ziko.js/wiki/Math-Complex)
  - ### [Matrix](https://github.com/zakarialaoui10/ziko.js/wiki/Math-Matrix)
